@@ -1,0 +1,34 @@
+command_id: 7B0.7B8.2147
+test_cases:
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 1.7
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700008080
+    7B82111000000000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 3.2
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700008080
+    7B82120000000000000
+- expected_values:
+    LS_LAT_G: -0.02
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 1.7
+    LS_YAW_RATE: 0
+  response: |-
+    7B810096147FF008080
+    7B82111000000000000
+- expected_values:
+    LS_LAT_G: -0.02
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 3.2
+    LS_YAW_RATE: 0
+  response: |-
+    7B810096147FF008080
+    7B82120000000000000

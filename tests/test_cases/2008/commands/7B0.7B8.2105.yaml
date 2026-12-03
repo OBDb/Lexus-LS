@@ -1,0 +1,6 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    LS_DECEL: 0.21388
+    LS_DECEL_2: 0.21388
+  response: 7B8056105818100

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2105
+test_cases:
+- expected_values:
+    LS_ECT_2105: 87
+  response: 7E80361057F
