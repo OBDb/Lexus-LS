@@ -1,0 +1,17 @@
+command_id: 7C0.7C8.2112
+test_cases:
+- expected_values:
+    LS_CHECK_ENGINE_LIGHT: 0
+    LS_P_SEATBELT_BUCKLE_LIGHT: 0
+    LS_TAIL_CANCEL_LIGHT: 0
+  response: 7C8056112000000
+- expected_values:
+    LS_CHECK_ENGINE_LIGHT: 0
+    LS_P_SEATBELT_BUCKLE_LIGHT: 1
+    LS_TAIL_CANCEL_LIGHT: 0
+  response: 7C8056112008000
+- expected_values:
+    LS_CHECK_ENGINE_LIGHT: 0
+    LS_P_SEATBELT_BUCKLE_LIGHT: 0
+    LS_TAIL_CANCEL_LIGHT: 0
+  response: 7C8056112010000

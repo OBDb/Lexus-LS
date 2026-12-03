@@ -6,3 +6,9 @@ test_cases:
     LS_TIRE_RL_SPD: 0
     LS_TIRE_RR_SPD: 0
   response: 7B80761030000000000
+- expected_values:
+    LS_TIRE_FL_SPD: 79.36
+    LS_TIRE_FR_SPD: 79.36
+    LS_TIRE_RL_SPD: 80.64
+    LS_TIRE_RR_SPD: 80.64
+  response: 7B80761033E3E3F3F00

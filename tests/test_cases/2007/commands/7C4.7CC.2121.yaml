@@ -1,0 +1,8 @@
+command_id: 7C4.7CC.2121
+test_cases:
+- expected_values:
+    LS_CABIN_T: 18
+  response: 7CC03612162
+- expected_values:
+    LS_CABIN_T: 30.25
+  response: 7CC03612193

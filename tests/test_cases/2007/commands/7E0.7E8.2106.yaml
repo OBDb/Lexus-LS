@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2106
+test_cases:
+- expected_values:
+    LS_STFT_B1: -7.03125
+  response: '7E803610677'
+- expected_values:
+    LS_STFT_B1: 5.46875
+  response: '7E803610687'

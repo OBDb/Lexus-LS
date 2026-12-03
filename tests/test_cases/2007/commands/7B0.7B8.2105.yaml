@@ -1,0 +1,44 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    LS_DECEL: -0.35647
+    LS_DECEL_2: 0.21388
+  response: |-
+    7B8100961057D81029F
+    7B821007FFF00000000
+- expected_values:
+    LS_DECEL: -0.21388
+    LS_DECEL_2: -0.35647
+  response: |-
+    7B8100961057E7D0456
+    7B8210F208000000000
+- expected_values:
+    LS_DECEL: 0.07129
+    LS_DECEL_2: -0.07129
+  response: |-
+    7B810096105807F040C
+    7B821002C8000000000
+- expected_values:
+    LS_DECEL: 0.78424
+    LS_DECEL_2: 0.64165
+  response: |-
+    7B810096105858404F5
+    7B82100FDC000000000
+- expected_values:
+    LS_DECEL: 1.06941
+    LS_DECEL_2: -0.78424
+  response: |-
+    7B810096105877A02FC
+    7B8210006C000000000
+- expected_values:
+    LS_DECEL: 2.21012
+    LS_DECEL_2: -1.35459
+  response: |-
+    7B8100961058F76062E
+    7B821307FFF00000000
+- expected_values:
+    LS_DECEL: 2.35271
+    LS_DECEL_2: -2.35271
+  response: |-
+    7B810096105906F064E
+    7B821397FFF00000000

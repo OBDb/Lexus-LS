@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.2101
+test_cases:
+- expected_values:
+    LS_DTC_COUNT: 0
+    LS_MIL: 0
+  response: '7E806610100076500'
+- expected_values:
+    LS_DTC_COUNT: 0
+    LS_MIL: 0
+  response: '7E806610100076565'

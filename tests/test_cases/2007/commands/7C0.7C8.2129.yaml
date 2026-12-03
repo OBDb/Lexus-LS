@@ -1,8 +1,8 @@
 command_id: 7C0.7C8.2129
 test_cases:
 - expected_values:
-    LS_7C0_2129_RAW: 135
-  response: 7C803612987
+    LS_7C0_2129_RAW: 15
+  response: 7C80361290F
 - expected_values:
-    LS_7C0_2129_RAW: 136
-  response: 7C803612988
+    LS_7C0_2129_RAW: 157
+  response: 7C80361299D
