@@ -2,9 +2,105 @@ command_id: 7B0.7B8.2147
 test_cases:
 - expected_values:
     LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: -15.6
+    LS_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B8216400E600000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: -8.5
+    LS_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B821AB00FE00000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: -3.8
+    LS_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B821DA000100000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: -1.1
+    LS_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B821F5000000000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 0.1
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700008080
+    7B82101000000000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 1.5
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700008080
+    7B8210F000100000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0.02
+    LS_STEER_ANGLE: 0.3
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700018080
+    7B8210300FF00000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0.02
+    LS_STEER_ANGLE: 1.6
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700018080
+    7B82110000100000000
+- expected_values:
+    LS_LAT_G: 0
     LS_LNG_G: -0.02
     LS_STEER_ANGLE: -24.3
     LS_YAW_RATE: 0
   response: |-
     7B81009614700FF807F
     7B8210D000000000000
+- expected_values:
+    LS_LAT_G: 0.02
+    LS_LNG_G: -0.02
+    LS_STEER_ANGLE: 367.4
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614701FF808E
+    7B8215A00E600000000
+- expected_values:
+    LS_LAT_G: 0.34
+    LS_LNG_G: -0.06
+    LS_STEER_ANGLE: 204
+    LS_YAW_RATE: 28
+  response: |-
+    7B81009614711FD9C87
+    7B821F8000300000000
+- expected_values:
+    LS_LAT_G: -0.44
+    LS_LNG_G: 0.26
+    LS_STEER_ANGLE: -236.4
+    LS_YAW_RATE: -36
+  response: |-
+    7B810096147EA0D5C76
+    7B821C4001500000000
+- expected_values:
+    LS_LAT_G: -0.02
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: -22.5
+    LS_YAW_RATE: 0
+  response: |-
+    7B810096147FF00807F
+    7B8211F00C500000000

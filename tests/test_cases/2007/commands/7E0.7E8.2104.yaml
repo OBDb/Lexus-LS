@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2104
+test_cases:
+- expected_values:
+    LS_LOAD: 0
+  response: '7E803610400'
+- expected_values:
+    LS_LOAD: 91.37255
+  response: 7E8036104E9

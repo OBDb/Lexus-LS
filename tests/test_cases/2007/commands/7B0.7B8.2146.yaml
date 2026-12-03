@@ -1,0 +1,30 @@
+command_id: 7B0.7B8.2146
+test_cases:
+- expected_values:
+    LS_ZP_DEC: 0
+    LS_ZP_DEC2: 0
+    LS_ZP_YAW: 0
+  response: |-
+    7B8100961460000807F
+    7B821D3920400000000
+- expected_values:
+    LS_ZP_DEC: 0
+    LS_ZP_DEC2: 0
+    LS_ZP_YAW: 0
+  response: |-
+    7B8100961460000807F
+    7B821D3940300000000
+- expected_values:
+    LS_ZP_DEC: 0
+    LS_ZP_DEC2: 0
+    LS_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B82100860100000000
+- expected_values:
+    LS_ZP_DEC: 0
+    LS_ZP_DEC2: 0
+    LS_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B82100940400000000

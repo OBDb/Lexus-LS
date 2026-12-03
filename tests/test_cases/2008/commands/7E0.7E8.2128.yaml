@@ -1,5 +1,20 @@
 command_id: 7E0.7E8.2128
 test_cases:
 - expected_values:
-    LS_7E0_2128_RAW: 2120771153
-  response: 7E80661287E686651
+    LS_7E0_2128_RAW: 1765097186
+  response: 7E806612869353EE2
+- expected_values:
+    LS_7E0_2128_RAW: 2088003073
+  response: 7E80661287C746601
+- expected_values:
+    LS_7E0_2128_RAW: 2113889993
+  response: 7E80661287DFF66C9
+- expected_values:
+    LS_7E0_2128_RAW: 2114021105
+  response: 7E80661287E0166F1
+- expected_values:
+    LS_7E0_2128_RAW: 2647623294
+  response: 7E80661289DCF867E
+- expected_values:
+    LS_7E0_2128_RAW: 2647629823
+  response: 7E80661289DCF9FFF

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2103
+test_cases:
+- expected_values:
+    LS_FUEL_SYS1: OpenLoopCold
+    LS_FUEL_SYS2: OpenLoopCold
+  response: '7E80461030101'
+- expected_values:
+    LS_FUEL_SYS1: ClosedLoop
+    LS_FUEL_SYS2: ClosedLoop
+  response: '7E80461030202'
+- expected_values:
+    LS_FUEL_SYS1: OpenLoopLoad
+    LS_FUEL_SYS2: OpenLoopLoad
+  response: '7E80461030404'

@@ -1,0 +1,14 @@
+command_id: 7B0.7B8.2106
+test_cases:
+- expected_values:
+    LS_YAW_1: -4
+    LS_YAW_2: -3
+  response: 7B80661067C7D7EF2
+- expected_values:
+    LS_YAW_1: 0
+    LS_YAW_2: 0
+  response: 7B806610680808000
+- expected_values:
+    LS_YAW_1: 9
+    LS_YAW_2: 9
+  response: 7B806610689898492

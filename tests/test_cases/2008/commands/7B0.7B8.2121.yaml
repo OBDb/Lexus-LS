@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LS_VSS_V3: 0
   response: 7B803612100
+- expected_values:
+    LS_VSS_V3: 121.6
+  response: 7B80361215F

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2128
+test_cases:
+- expected_values:
+    LS_7E0_2128_RAW: 1994480121
+  response: 7E806612876E159F9
+- expected_values:
+    LS_7E0_2128_RAW: 2106811905
+  response: 7E80661287D936601
+- expected_values:
+    LS_7E0_2128_RAW: 2130667609
+  response: 7E80661287EFF6859
+- expected_values:
+    LS_7E0_2128_RAW: 2131126041
+  response: 7E80661287F066719
+- expected_values:
+    LS_7E0_2128_RAW: 2647629823
+  response: 7E80661289DCF9FFF

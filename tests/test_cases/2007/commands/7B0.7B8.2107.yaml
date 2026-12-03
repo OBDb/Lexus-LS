@@ -1,0 +1,23 @@
+command_id: 7B0.7B8.2107
+test_cases:
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 0.45098
+  response: 7B806610717161717
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 0.45098
+  response: 7B806610717161718
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 0.45098
+  response: 7B806610717171717
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 0.45098
+  response: 7B806610717171718
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 0.52941
+  response: 7B80661071B1A1B1B
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 0.68627
+  response: 7B806610723232424
+- expected_values:
+    LS_WHEEL_CYLINDER_PRESSURE: 1.13725
+  response: 7B80661073A3A3B3B

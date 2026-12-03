@@ -3,11 +3,19 @@ test_cases:
 - expected_values:
     LS_LAT_G: 0
     LS_LNG_G: 0
-    LS_STEER_ANGLE: 1.7
+    LS_STEER_ANGLE: -28.5
     LS_YAW_RATE: 0
   response: |-
-    7B81009614700008080
-    7B82111000000000000
+    7B8100961470000807E
+    7B821E3000000000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: -27
+    LS_YAW_RATE: 0
+  response: |-
+    7B8100961470000807E
+    7B821F2000000000000
 - expected_values:
     LS_LAT_G: 0
     LS_LNG_G: 0
@@ -17,6 +25,62 @@ test_cases:
     7B81009614700008080
     7B82120000000000000
 - expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: 0.12
+    LS_STEER_ANGLE: -4.5
+    LS_YAW_RATE: 0
+  response: |-
+    7B8100961470006807F
+    7B821D300ED00000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: -0.04
+    LS_STEER_ANGLE: -3.1
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700FE807F
+    7B821E1000000000000
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: -0.04
+    LS_STEER_ANGLE: 38.9
+    LS_YAW_RATE: 1
+  response: |-
+    7B81009614700FE8181
+    7B8218500FB00000000
+- expected_values:
+    LS_LAT_G: 0.02
+    LS_LNG_G: 0
+    LS_STEER_ANGLE: 0.7
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614701008080
+    7B82107000100000000
+- expected_values:
+    LS_LAT_G: 0.02
+    LS_LNG_G: 0.12
+    LS_STEER_ANGLE: 184.4
+    LS_YAW_RATE: 3
+  response: |-
+    7B81009614701068387
+    7B82134001200000000
+- expected_values:
+    LS_LAT_G: 0.04
+    LS_LNG_G: 0.02
+    LS_STEER_ANGLE: 1.4
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614702018080
+    7B8210E000100000000
+- expected_values:
+    LS_LAT_G: -0.16
+    LS_LNG_G: 0.06
+    LS_STEER_ANGLE: -108
+    LS_YAW_RATE: -15
+  response: |-
+    7B810096147F803717B
+    7B821C8000400000000
+- expected_values:
     LS_LAT_G: -0.02
     LS_LNG_G: 0
     LS_STEER_ANGLE: 1.7
@@ -24,11 +88,3 @@ test_cases:
   response: |-
     7B810096147FF008080
     7B82111000000000000
-- expected_values:
-    LS_LAT_G: -0.02
-    LS_LNG_G: 0
-    LS_STEER_ANGLE: 3.2
-    LS_YAW_RATE: 0
-  response: |-
-    7B810096147FF008080
-    7B82120000000000000
