@@ -1,0 +1,10 @@
+command_id: 7B0.7B8.2147
+test_cases:
+- expected_values:
+    LS_LAT_G: 0
+    LS_LNG_G: -0.02
+    LS_STEER_ANGLE: -24.3
+    LS_YAW_RATE: 0
+  response: |-
+    7B81009614700FF807F
+    7B8210D000000000000

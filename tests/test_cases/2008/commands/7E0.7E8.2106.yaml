@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2106
+test_cases:
+- expected_values:
+    LS_STFT_B1: 1.5625
+  response: '7E803610682'
