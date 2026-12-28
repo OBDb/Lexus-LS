@@ -253,7 +253,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "06"}, "freq": 1, "dbgfilter": { "to": 2006, "from": 2009 },
   "signals": [
-    {"id": "LS_STFT_B1", "path": "Fuel", "fmt": { "len": 8, "max": 99.21875, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Short term fuel trim, bank 1"}
+    {"id": "LS_STFT_B1", "path": "Fuel", "fmt": { "len": 8, "max": 99.2188, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Short term fuel trim, bank 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "07"}, "freq": 1,
   "signals": [
